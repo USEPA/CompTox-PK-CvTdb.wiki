@@ -1,1 +1,0 @@
-We have a CvT template file
