@@ -12,7 +12,7 @@ The CvT template file located [here](https://github.com/USEPA/CompTox-PK-CvTdb/b
 An important part of the template is the "id" fields.  The "id" fields are important for creating linkages between the sheets.  In the database they are auto populated, but while using the template, a user must define and ensure that the ids refer back to the appropriate information.
 
 ### Documents
-The Documents sheet is intended for documenting information associated with the article from which the data is being extracted.  The information collected is much as would be expected.  The columns are
+The _Documents_ sheet is intended for documenting information associated with the article from which the data is being extracted.  The information collected is much as would be expected.  The columns are
 
 * id - a field which should have a unique integer that will allow you to refer back to the document from other sheets
 * pmid - the pubmed id for the article
@@ -22,4 +22,7 @@ The Documents sheet is intended for documenting information associated with the 
 * title - the title of the publication
 
 ### Studies
-The studies sheet is intended for storing information on the 
+The _Studies_ sheet is intended for storing information on a set of conditions in a PK experiment.  Often a single experiment will have several sets of conditions and a single article may have multiple experiments described.  The columns are
+
+* id - a field which should have a unique integer that will allow you to refer back to this study from other sheets
+* fk_extraction_document_id - an integer that refers back to a row in the _Documents_ sheet describing the article that this study is documented in
