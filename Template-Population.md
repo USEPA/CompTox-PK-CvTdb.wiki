@@ -1,0 +1,1 @@
+Extracting data from another source and putting it in the template is complex in that the meta-data collection for the experiment often requires a rather deep understanding of in vivo PK experiments.  Contained in this page is a description of how we have used the template and examples of data extraction.
