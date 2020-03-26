@@ -76,7 +76,7 @@ Finally we have reached the sheet where concentration-time value pairs for a ser
 * fk_series_id - an integer that refers back to a row (as identified by the id column) in the _Series_ sheet describing the series information
 * time - a time value (no units)
 * conc - a concentration value (no units)
-* conc_sd -
-* conc_lower_bound -
-* conc_upper_bound - 
+* conc_sd - a standard deviation for the concentration value
+* conc_lower_bound - a lower bound for the concentration value
+* conc_upper_bound - an upper bound for the concentration value
 
