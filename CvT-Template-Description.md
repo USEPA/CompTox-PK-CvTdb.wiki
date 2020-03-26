@@ -36,3 +36,6 @@ The _Studies_ sheet is intended for storing information on a set of conditions i
 * dose_volume - when a dose is dissolved the volume of the solution used for dosing is provided and should be captured in this field
 * fasting_period - the length of time an animal is fasted prior to dosing.  Fasting can have a big effect on the absorption of oral doses so should be reported in this field.
 * curator_comment - there are many things that cannot be captured about the experiment in the other columns and anything the curator thinks may be important about the experiment that is not captured should be written in this field
+
+### Subjects
+The _Subjects_ sheet is intended for storing information on the animals used in the experiments.  Sometimes the information for the animals is 
