@@ -1,7 +1,8 @@
-Extracting data from another source and putting it in the template is complex in that the meta-data collection for the experiment often requires a rather deep understanding of in vivo PK experiments.  Contained in this page is a description of how we have used the template and examples of data extraction.
+Extracting data from another source and putting it in the template is complex in that the meta-data collection for the experiment often requires a rather deep understanding of in vivo PK experiments.  Contained in this page is a description of templates that are available.
 
 ## CvT xlsx Template Description
-The CvT template file located [here](https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/CvT_data_template.xlsx) is an excel file containing a sheet corresponding to each table contained in the database.  The sheets in the order that is typically appropriate for population are as follows:
+Two template files exist for CvT data organization.  One template tailored to extraction of data from articles is located 
+[here](https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/CvT_data_template_articles.xlsx).  This excel file contains a sheet corresponding to each table contained in the database.  The sheets in the order that is typically appropriate for population are as follows:
 
 1. Documents
 2. Studies
