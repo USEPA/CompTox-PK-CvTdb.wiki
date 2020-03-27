@@ -6,6 +6,11 @@ For manual curation, we recommend populating a new xlsx template for each articl
 [[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/google_scholar_search.PNG]]
 **Fig 1.** Finding a pdf using Google Scholar
 
+
 [[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/document_info.PNG]]
 **Fig 2.** _Document_ information in PMID_30806398 highlighted
 
+### Studies
+While extraction for _Documents_ is pretty self explanatory, the extraction of _Studies_ is where the complexity begins and requires a pretty thorough understanding of the experiments described in the article.  A study is generally equivalent to a single dosing strategy for a test substance.  If the test substance is different or the dosing regime changes in any way, it is considered a new study.  
+
+In this publication there are 6 different dosing regimes: 3 intravenous doses of PHZ at 5, 10, and 20 mg/kg; and 3 oral gavage doses at 50, 100, and 200 mg/kg.  This content 
