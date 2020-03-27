@@ -3,12 +3,13 @@ Populating the template can be very difficult and is highly manual due to the he
 ### Documents
 For manual curation, we recommend populating a new xlsx template for each article to facilitate mapping during the load into the database and to reduce possible errors during template creation and parsing.  Therefore, the _Documents_ sheet should only contain a single row of data.  For PMID_30806398, the title was found using the search from the pmid on pubmed ([https://www.ncbi.nlm.nih.gov/pubmed/](https://www.ncbi.nlm.nih.gov/pubmed/)).  This title was used to search Google Scholar ([https://scholar.google.com/](https://scholar.google.com/) which provided a link to the pdf (see Fig 1).  Once a pdf has been sourced, the extraction of the fields is quite straightforward with all information typically occurring on the first page (See Fig 2).
 
-[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/google_scholar_search.PNG]]
 **Fig 1.** Finding a pdf using Google Scholar
+[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/google_scholar_search.PNG]]
 
 
-[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/document_info.PNG]]
 **Fig 2.** _Document_ information in PMID_30806398 highlighted
+[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/document_info.PNG]]
+
 
 ### Studies
 While extraction for _Documents_ is pretty self explanatory, the extraction of _Studies_ is where the complexity begins and requires a pretty thorough understanding of the experiments described in the article.  A study is generally equivalent to a single dosing strategy for a test substance.  If the test substance is different or the dosing regime changes in any way, it is considered a new study.  
