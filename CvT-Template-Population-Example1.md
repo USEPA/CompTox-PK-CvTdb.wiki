@@ -14,4 +14,24 @@ For manual curation, we recommend populating a new xlsx template for each articl
 ### Studies
 While extraction for _Documents_ is pretty self explanatory, the extraction of _Studies_ is where the complexity begins and requires a pretty thorough understanding of the experiments described in the article.  A study is generally equivalent to a single dosing strategy for a test substance.  If the test substance is different or the dosing regime changes in any way, it is considered a new study.  
 
-In this publication there are 6 different dosing regimes: 3 intravenous doses of PHZ at 5, 10, and 20 mg/kg; and 3 oral gavage doses at 50, 100, and 200 mg/kg.  This content 
+In this publication there are 6 different dosing regimes: 3 intravenous doses of PHZ at 5, 10, and 20 mg/kg; and 3 oral gavage doses at 50, 100, and 200 mg/kg.  This content can be found in the paper in the "Methods>Animal experiments" section 2.3 (See Fig 3).  An important note when reading the information is that performs a 10 mg/kg dosing on normal animals is the same study as performing a 10 mg/kg dosing on T2D animals.  It is only the subject that has been changed.
+
+**Fig 3.** _Study_ information in PMID_30806398 highlighted
+[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/study_info.PNG]]
+
+### Subjects
+The animals that are tested are generally pretty simple to describe in the _Subjects_ sheet, unless complex preparation of the animals is done to simulate a disease state.  In this case there are 2 different types of subjects: the normal mice and the T2D mice.  Occasionally, publication provide detailed information on the subjects (particular for human PK trials) in which case the complexity of the subjects can be high.  However, in this case the information contained "Methods>Animals" section 2.2 (see Fig 4) is sufficient to populate the two subject records in the template.
+
+**Fig 4.** _Subject_ information in PMID_30806398 highlighted
+[[https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/subject_info.PNG]]
+
+### Series
+Series correspond to each line in the PK graph, and it can sometimes be difficult to understand the information that is being presented in that graph. Also, the same information can be presented in more than one figure.  This example has some complexity as the analytical methods are being used to detect (1) parent PHZ (PHZ that exists as PHT in the plasma) (2) total PHZ (parent PHZ + conjugated PHZ) and (3) total PHT (parent PHT + conjugated PHT).  Additionally, some of the graphs have zoomed in panels, meaning the same data is displayed more than once.  In total, 19 distinct series were extracted.  In this case, it was decided to extract the data from the following figures in the paper: Fig 4 (9 series), Fig 6 (2 series), Fig 7 (6 series), and Fig 8 (2 series).  It should be noted that Fig 6 replicates its normal curves from Fig 4 and Figure 8 replicates its T2D curves from Figure 7.
+
+Most of the metadata information from the series come from the figure captions.  
+
+### Conc_Time_Values
+
+Data was extracted using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/) by taking each 
+
+
