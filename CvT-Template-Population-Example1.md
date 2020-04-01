@@ -28,10 +28,11 @@ The animals that are tested are generally pretty simple to describe in the _Subj
 ### Series
 Series correspond to each line in the PK graph, and it can sometimes be difficult to understand the information that is being presented in that graph. Also, the same information can be presented in more than one figure.  This example has some complexity as the analytical methods are being used to detect (1) parent PHZ (PHZ that exists as PHT in the plasma) (2) total PHZ (parent PHZ + conjugated PHZ) and (3) total PHT (parent PHT + conjugated PHT).  Additionally, some of the graphs have zoomed in panels, meaning the same data is displayed more than once.  In total, 19 distinct series were extracted.  In this case, it was decided to extract the data from the following figures in the paper: Fig 4 (9 series), Fig 6 (2 series), Fig 7 (6 series), and Fig 8 (2 series).  It should be noted that Fig 6 replicates its normal curves from Fig 4 and Figure 8 replicates its T2D curves from Figure 7.
 
-Most of the metadata information from the series come from the figure captions.  
+Most of the metadata information from the series come from the figure captions.  The difficulty comes in properly mapping the series to its study and subjects.  This is easier (provided you have enough monitor space) if you open each sheet in its own window using the "View>New Window" capabilities in excel.  That way, the series tab can be viewed at the same time as the study and subject tabs to ensure the id mapping is preserved.
 
 ### Conc_Time_Values
+Finally, it is time to extract the actual data.  This is the most mundane part of the task.  First each figure containing data is put into a png (in my case using the Windows 10 native "Snipping Tool" though there are many options for getting an image out of the pdf).  Then data was extracted using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/).
 
-Data was extracted using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/) by taking each 
+Using Fig 4a, the 
 
 
