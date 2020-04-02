@@ -1,4 +1,4 @@
-Populating the template can be very difficult and is highly manual due to the heterogeneity in PK articles.  This example using article "Comparative oral and intravenous pharmacokinetics of phlorizin in rats having type 2 diabetes and in normal rats based on phase II metabolism" ([https://doi.org/10.1039/C8FO02242A](https://doi.org/10.1039/C8FO02242A)) with a pmid of 30806398 represents a typical case and, while informative, will not necessarily be reflective of some more complicated extractions.
+Populating the template can be very difficult and is highly manual due to the heterogeneity in PK articles.  This example using article "Comparative oral and intravenous pharmacokinetics of phlorizin in rats having type 2 diabetes and in normal rats based on phase II metabolism" ([https://doi.org/10.1039/C8FO02242A](https://doi.org/10.1039/C8FO02242A)) with a pmid of 30806398 represents a typical case and, while informative, will not necessarily be reflective of some more complicated extractions.  The pdf and filled in template are available in https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/Example1
 
 ### Documents
 For manual curation, we recommend populating a new xlsx template for each article to facilitate mapping during the load into the database and to reduce possible errors during template creation and parsing.  Therefore, the _Documents_ sheet should only contain a single row of data.  For PMID_30806398, the title was found using the search from the pmid on pubmed ([https://www.ncbi.nlm.nih.gov/pubmed/](https://www.ncbi.nlm.nih.gov/pubmed/)).  This title was used to search Google Scholar ([https://scholar.google.com/](https://scholar.google.com/) which provided a link to the pdf (see Fig 1).  Once a pdf has been sourced, the extraction of the fields is quite straightforward with all information typically occurring on the first page (See Fig 2).
@@ -31,8 +31,8 @@ Series correspond to each line in the PK graph, and it can sometimes be difficul
 Most of the metadata information from the series come from the figure captions.  The difficulty comes in properly mapping the series to its study and subjects.  This is easier (provided you have enough monitor space) if you open each sheet in its own window using the "View>New Window" capabilities in excel.  That way, the series tab can be viewed at the same time as the study and subject tabs to ensure the id mapping is preserved.
 
 ### Conc_Time_Values
-Finally, it is time to extract the actual data.  This is the most mundane part of the task.  First each figure containing data is put into a png (in my case using the Windows 10 native "Snipping Tool" though there are many options for getting an image out of the pdf).  Then data was extracted using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/).
+Finally, it is time to extract the actual data.  This is the most mundane part of the task.  First each figure containing data is put into a png (in my case using the Windows 10 native "Snipping Tool", though there are many options for getting an image out of the pdf).  Then data was extracted using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/).
 
-Using Fig 4a, the 
+Using Fig 4a from the publication as an example, the extracted image was uploaded into WebPlotDigitizer.  
 
 
