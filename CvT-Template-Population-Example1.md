@@ -1,4 +1,5 @@
-CvTdb is a database of toxicokinetic tissue concentration vs. time (CvT) data extracted from the scientific literature.
+CvTdb is a database of toxicokinetic tissue concentration vs. time (CvT) data extracted from the scientific literature. We are primarily interested in organic compounds, including pharmaceuticals, pesticides, industrial chemicals, and any other chemical likely to be found in commerce or the environment.
+
 PubMed ID’s (PMID) are the way we identify papers – all data and other information are linked together with the PMID’s. You can access PubMed at [https://www.ncbi.nlm.nih.gov/pubmed](https://www.ncbi.nlm.nih.gov/pubmed) 
 
 Populating the template (which is an Excel workbook) can be very difficult and is highly manual due to the heterogeneity in PK articles.  This example using article "Comparative oral and intravenous pharmacokinetics of phlorizin in rats having type 2 diabetes and in normal rats based on phase II metabolism" ([https://doi.org/10.1039/C8FO02242A](https://doi.org/10.1039/C8FO02242A)) with a pmid of 30806398 represents a typical case and, while informative, will not necessarily be reflective of some more complicated extractions.  The pdf and filled in template are available in https://github.com/USEPA/CompTox-PK-CvTdb/blob/master/WikiImages/Example1
